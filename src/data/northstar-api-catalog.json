@@ -1,0 +1,4732 @@
+{
+  "title": "Northstar",
+  "version": "2.0.0",
+  "total_paths": 150,
+  "total_operations": 262,
+  "operations": [
+    {
+      "method": "GET",
+      "path": "/access_grants",
+      "tag": "AccessGrants",
+      "summary": "Get all access grants",
+      "description": "Return all Access Grants that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/access_grants",
+      "tag": "AccessGrants",
+      "summary": "Create access grant",
+      "description": "Create an Access Grant.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/access_grants/{access_grant_token}",
+      "tag": "AccessGrants",
+      "summary": "Get access grant by token",
+      "description": "Return a specific Access Grant.",
+      "params": [
+        {
+          "name": "access_grant_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/access_grants/{access_grant_token}",
+      "tag": "AccessGrants",
+      "summary": "Update access grant",
+      "description": "Update an AccessGrant.",
+      "params": [
+        {
+          "name": "access_grant_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/access_grants/{access_grant_token}",
+      "tag": "AccessGrants",
+      "summary": "Delete access grant",
+      "description": "Delete an Access Grant.",
+      "params": [
+        {
+          "name": "access_grant_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/access_policies",
+      "tag": "AccessPolicies",
+      "summary": "Get all access policies",
+      "description": "Return all Access Policies for the current account.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/access_policies",
+      "tag": "AccessPolicies",
+      "summary": "Create access policy",
+      "description": "Create an Access Policy. Requires a personal API token belonging to a user with the Owner role and the write scope.",
+      "params": []
+    },
+    {
+      "method": "PUT",
+      "path": "/access_policies/{access_policy_token}",
+      "tag": "AccessPolicies",
+      "summary": "Update access policy",
+      "description": "Update an Access Policy. Requires a personal API token belonging to a user with the Owner role and the write scope.",
+      "params": [
+        {
+          "name": "access_policy_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/access_policies/{access_policy_token}",
+      "tag": "AccessPolicies",
+      "summary": "Delete access policy",
+      "description": "Delete an Access Policy. Requires a personal API token belonging to a user with the Owner role and the write scope.",
+      "params": [
+        {
+          "name": "access_policy_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/annotations",
+      "tag": "Annotations",
+      "summary": "Get all annotations",
+      "description": "Return all Annotations.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "report_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/annotations",
+      "tag": "Annotations",
+      "summary": "Create an annotation",
+      "description": "Create an Annotation.",
+      "params": []
+    },
+    {
+      "method": "PUT",
+      "path": "/annotations/{annotation_token}",
+      "tag": "Annotations",
+      "summary": "Update an annotation",
+      "description": "Update an Annotation.",
+      "params": [
+        {
+          "name": "annotation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/annotations/{annotation_token}",
+      "tag": "Annotations",
+      "summary": "Delete an annotation",
+      "description": "Delete an Annotation.",
+      "params": [
+        {
+          "name": "annotation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/anomaly_alerts",
+      "tag": "AnomalyAlerts",
+      "summary": "Get all anomaly alerts",
+      "description": "Return all Anomaly Alerts that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "service",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "cost_category",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "cost_report_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/anomaly_alerts/{anomaly_alert_token}",
+      "tag": "AnomalyAlerts",
+      "summary": "Get anomaly alert by token",
+      "description": "Return an AnomalyAlert that the current API token has access to.",
+      "params": [
+        {
+          "name": "anomaly_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/anomaly_alerts/{anomaly_alert_token}",
+      "tag": "AnomalyAlerts",
+      "summary": "Update anomaly alert",
+      "description": "Update an AnomalyAlert.",
+      "params": [
+        {
+          "name": "anomaly_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/anomaly_notifications",
+      "tag": "AnomalyNotifications",
+      "summary": "Get all anomaly notifications",
+      "description": "Return all Anomaly Notifications.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "cost_report_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/anomaly_notifications",
+      "tag": "AnomalyNotifications",
+      "summary": "Create anomaly notification",
+      "description": "Create an Anomaly Notification for a Cost Report.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/anomaly_notifications/{anomaly_notification_token}",
+      "tag": "AnomalyNotifications",
+      "summary": "Get anomaly notification by token",
+      "description": "Return an Anomaly Notification that the current API token has access to.",
+      "params": [
+        {
+          "name": "anomaly_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/anomaly_notifications/{anomaly_notification_token}",
+      "tag": "AnomalyNotifications",
+      "summary": "Update anomaly notification",
+      "description": "Update an Anomaly Notification.",
+      "params": [
+        {
+          "name": "anomaly_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/anomaly_notifications/{anomaly_notification_token}",
+      "tag": "AnomalyNotifications",
+      "summary": "Delete anomaly notification",
+      "description": "Delete an Anomaly Notification.",
+      "params": [
+        {
+          "name": "anomaly_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/audit_logs",
+      "tag": "AuditLogs",
+      "summary": "Get all audit logs",
+      "description": "Return all AuditLogs.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "user",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "action",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "object_name",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "source",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "object_type",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "object_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/audit_logs/{audit_log_token}",
+      "tag": "AuditLogs",
+      "summary": "Get audit log by token",
+      "description": "Return a specific AuditLog.",
+      "params": [
+        {
+          "name": "audit_log_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/billing_profiles",
+      "tag": "BillingProfiles",
+      "summary": "Get all billing profiles",
+      "description": "Returns a list of billing profiles (MSP invoicing required).",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/billing_profiles",
+      "tag": "BillingProfiles",
+      "summary": "Create billing profile",
+      "description": "Create a billing profile (MSP invoicing required).",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/billing_profiles/{billing_profile_token}",
+      "tag": "BillingProfiles",
+      "summary": "Get billing profile by token",
+      "description": "Requires MSP invoicing to be enabled on the account.",
+      "params": [
+        {
+          "name": "billing_profile_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/billing_profiles/{billing_profile_token}",
+      "tag": "BillingProfiles",
+      "summary": "Update billing profile",
+      "description": "Requires MSP invoicing to be enabled on the account.",
+      "params": [
+        {
+          "name": "billing_profile_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/billing_profiles/{billing_profile_token}",
+      "tag": "BillingProfiles",
+      "summary": "Delete billing profile",
+      "description": "Requires MSP invoicing to be enabled on the account.",
+      "params": [
+        {
+          "name": "billing_profile_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/billing_rules",
+      "tag": "BillingRules",
+      "summary": "Get all billing rules",
+      "description": "Returns a list of billing rules. MSP rules apply to managed accounts. Rules on any other account apply to that account's own costs. Managed accounts cannot manage billing rules. Requires the Owner, Integration Owner, or ",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/billing_rules",
+      "tag": "BillingRules",
+      "summary": "Create billing rule",
+      "description": "Create a BillingRule. MSP rules apply to managed accounts. Rules on any other account apply to that account's own costs. Managed accounts cannot manage billing rules. Requires the Owner, Integration Owner, or Manager rol",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/billing_rules/{billing_rule_token}",
+      "tag": "BillingRules",
+      "summary": "Get billing rule by token",
+      "description": "Return a BillingRule. MSP rules apply to managed accounts. Rules on any other account apply to that account's own costs. Managed accounts cannot manage billing rules. Requires the Owner, Integration Owner, or Manager rol",
+      "params": [
+        {
+          "name": "billing_rule_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/billing_rules/{billing_rule_token}",
+      "tag": "BillingRules",
+      "summary": "Update billing rule",
+      "description": "Update a BillingRule. MSP rules apply to managed accounts. Rules on any other account apply to that account's own costs. Managed accounts cannot manage billing rules. Requires the Owner, Integration Owner, or Manager rol",
+      "params": [
+        {
+          "name": "billing_rule_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/billing_rules/{billing_rule_token}",
+      "tag": "BillingRules",
+      "summary": "Delete billing rule",
+      "description": "Delete a BillingRule. MSP rules apply to managed accounts. Rules on any other account apply to that account's own costs. Managed accounts cannot manage billing rules. Requires the Owner, Integration Owner, or Manager rol",
+      "params": [
+        {
+          "name": "billing_rule_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/budget_alerts",
+      "tag": "BudgetAlerts",
+      "summary": "Get all budget alerts",
+      "description": "Return all BudgetAlerts.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "budget_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/budget_alerts",
+      "tag": "BudgetAlerts",
+      "summary": "Create budget alert",
+      "description": "Create a Budget Alert.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/budget_alerts/{budget_alert_token}",
+      "tag": "BudgetAlerts",
+      "summary": "Get budget alert by token",
+      "description": "Return a BudgetAlert.",
+      "params": [
+        {
+          "name": "budget_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/budget_alerts/{budget_alert_token}",
+      "tag": "BudgetAlerts",
+      "summary": "Update budget alert",
+      "description": "Updates an existing BudgetAlert.",
+      "params": [
+        {
+          "name": "budget_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/budget_alerts/{budget_alert_token}",
+      "tag": "BudgetAlerts",
+      "summary": "Delete budget alert",
+      "description": "Delete a BudgetAlert.",
+      "params": [
+        {
+          "name": "budget_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/budgets",
+      "tag": "Budgets",
+      "summary": "Get all budgets",
+      "description": "Return all Budgets.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/budgets",
+      "tag": "Budgets",
+      "summary": "Create budget",
+      "description": "Create a Budget.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/budgets/{budget_token}",
+      "tag": "Budgets",
+      "summary": "Get budget by token",
+      "description": "Return a Budget.",
+      "params": [
+        {
+          "name": "include_performance",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "budget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/budgets/{budget_token}",
+      "tag": "Budgets",
+      "summary": "Update budget",
+      "description": "Update a Budget.",
+      "params": [
+        {
+          "name": "budget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/budgets/{budget_token}",
+      "tag": "Budgets",
+      "summary": "Delete budget",
+      "description": "Delete a Budget.",
+      "params": [
+        {
+          "name": "budget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics",
+      "tag": "BusinessMetrics",
+      "summary": "Get all business metrics",
+      "description": "Return all BusinessMetrics that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/business_metrics",
+      "tag": "BusinessMetrics",
+      "summary": "Create business metric",
+      "description": "Create a new BusinessMetric.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics/{business_metric_token}",
+      "tag": "BusinessMetrics",
+      "summary": "Get business metric by token",
+      "description": "Return a BusinessMetric.",
+      "params": [
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/business_metrics/{business_metric_token}",
+      "tag": "BusinessMetrics",
+      "summary": "Update business metric",
+      "description": "Updates an existing BusinessMetric.",
+      "params": [
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/business_metrics/{business_metric_token}",
+      "tag": "BusinessMetrics",
+      "summary": "Delete business metric",
+      "description": "Deletes an existing BusinessMetric.",
+      "params": [
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics/{business_metric_token}/labels",
+      "tag": "BusinessMetrics",
+      "summary": "Get business metric labels",
+      "description": "Return labels of a BusinessMetric.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics/{business_metric_token}/values",
+      "tag": "BusinessMetrics",
+      "summary": "Get business metric values",
+      "description": "Return values of a BusinessMetric",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "label_values",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_bin",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/business_metrics/{business_metric_token}/values",
+      "tag": "BusinessMetrics",
+      "summary": "Delete business metric values",
+      "description": "Deletes Business Metric values (historical or forecasted unit metrics). BusinessMetrics whose values are stored in ClickHouse only support deleting every historical value or every forecasted value, so supplying start_dat",
+      "params": [
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "label",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "forecasted",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics/{business_metric_token}/ranked_values",
+      "tag": "BusinessMetrics",
+      "summary": "",
+      "description": "Get monthly business metric values for the highest-total labels in a date range",
+      "params": [
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "top_labels",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/business_metrics/{business_metric_token}/forecasted_values",
+      "tag": "BusinessMetrics",
+      "summary": "Get business metric forecasted values",
+      "description": "Return forecasted values of a BusinessMetric",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/business_metrics/{business_metric_token}/values.csv",
+      "tag": "BusinessMetrics",
+      "summary": "Update business metric values from CSV",
+      "description": "Updates the values for an existing BusinessMetric from a CSV file.",
+      "params": [
+        {
+          "name": "business_metric_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/canvases",
+      "tag": "Canvases",
+      "summary": "Get all canvases",
+      "description": "Return all Canvases.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/canvases",
+      "tag": "Canvases",
+      "summary": "Create canvas",
+      "description": "Create a Canvas.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/canvases/{canvas_token}",
+      "tag": "Canvases",
+      "summary": "Get canvas by token",
+      "description": "Return a specific Canvas.",
+      "params": [
+        {
+          "name": "canvas_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/canvases/{canvas_token}",
+      "tag": "Canvases",
+      "summary": "Update canvas",
+      "description": "Update a Canvas.",
+      "params": [
+        {
+          "name": "canvas_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/canvases/{canvas_token}",
+      "tag": "Canvases",
+      "summary": "Delete canvas",
+      "description": "Delete a Canvas.",
+      "params": [
+        {
+          "name": "canvas_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_alerts/{cost_alert_token}/events",
+      "tag": "CostAlertEvents",
+      "summary": "Get all cost alert events",
+      "description": "Get all CostAlertEvents",
+      "params": [
+        {
+          "name": "cost_alert_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "report_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_alerts/{cost_alert_token}/events/{event_token}",
+      "tag": "CostAlertEvents",
+      "summary": "Get cost alert event by token",
+      "description": "Get a CostAlertEvent",
+      "params": [
+        {
+          "name": "cost_alert_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "event_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_alerts",
+      "tag": "CostAlerts",
+      "summary": "Get all cost alerts",
+      "description": "List all Cost Alerts",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/cost_alerts",
+      "tag": "CostAlerts",
+      "summary": "Create cost alert",
+      "description": "Create a new Cost Alert",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/cost_alerts/{cost_alert_token}",
+      "tag": "CostAlerts",
+      "summary": "Get cost alert by token",
+      "description": "Get a Cost Alert",
+      "params": [
+        {
+          "name": "cost_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/cost_alerts/{cost_alert_token}",
+      "tag": "CostAlerts",
+      "summary": "Update cost alert",
+      "description": "Update a Cost Alert",
+      "params": [
+        {
+          "name": "cost_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/cost_alerts/{cost_alert_token}",
+      "tag": "CostAlerts",
+      "summary": "Delete cost alert",
+      "description": "Delete a Cost Alert",
+      "params": [
+        {
+          "name": "cost_alert_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_providers",
+      "tag": "CostProvider",
+      "summary": "Get cost providers",
+      "description": "List CostProviders available to query in a given Workspace.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_provider_accounts",
+      "tag": "CostProviderAccounts",
+      "summary": "Get all cost provider accounts",
+      "description": "List CostProviderAccounts available in a given Workspace. Callers with restricted cost access only see accounts with policy-visible imported cost data from the first day of the previous calendar month through today, incl",
+      "params": [
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "account_id",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "account_name",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_reports",
+      "tag": "Costs",
+      "summary": "Get all cost reports",
+      "description": "Return all CostReports.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "folder_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/cost_reports",
+      "tag": "Costs",
+      "summary": "Create cost report",
+      "description": "Create a CostReport.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/cost_reports/{cost_report_token}",
+      "tag": "Costs",
+      "summary": "Get cost report by token",
+      "description": "Return a CostReport.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/cost_reports/{cost_report_token}",
+      "tag": "Costs",
+      "summary": "Update cost report",
+      "description": "Update a CostReport.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/cost_reports/{cost_report_token}",
+      "tag": "Costs",
+      "summary": "Delete cost report",
+      "description": "Delete a CostReport.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_reports/{cost_report_token}/forecasted_costs",
+      "tag": "Costs",
+      "summary": "Get forecasted costs for a cost report",
+      "description": "Return all ForecastedCosts.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "service",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/costs/data_exports",
+      "tag": "Costs",
+      "summary": "Generate cost data export",
+      "description": "Generate a DataExport of costs.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/costs",
+      "tag": "Costs",
+      "summary": "Get costs for cost report or VQL filter",
+      "description": "Return all Costs for a CostReport or VQL filter.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "groupings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "order",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "sort_column",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "sort_direction",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_bin",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[include_credits]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[include_refunds]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[include_discounts]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[include_tax]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[amortize]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[unallocated]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[aggregate_by]",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "settings[show_previous_period]",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/cost_services",
+      "tag": "CostService",
+      "summary": "Get cost services",
+      "description": "List CostServices available to query in a given Workspace.",
+      "params": [
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/custom_calculations",
+      "tag": "CustomCalculations",
+      "summary": "Get all custom calculations",
+      "description": "Return all CustomCalculations that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/custom_calculations",
+      "tag": "CustomCalculations",
+      "summary": "Create a custom calculation",
+      "description": "Create a CustomCalculation. Customer-created calculations are always editable; is_read_only cannot be set.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/custom_calculations/{custom_calculation_token}",
+      "tag": "CustomCalculations",
+      "summary": "Get a custom calculation",
+      "description": "Return a CustomCalculation by its token.",
+      "params": [
+        {
+          "name": "custom_calculation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/custom_calculations/{custom_calculation_token}",
+      "tag": "CustomCalculations",
+      "summary": "Update a custom calculation",
+      "description": "Update a CustomCalculation. Read-only calculations allow attachment changes only; is_read_only cannot be changed.",
+      "params": [
+        {
+          "name": "custom_calculation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/custom_calculations/{custom_calculation_token}",
+      "tag": "CustomCalculations",
+      "summary": "Delete a custom calculation",
+      "description": "Delete a CustomCalculation. Read-only calculations cannot be deleted.",
+      "params": [
+        {
+          "name": "custom_calculation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard_notifications",
+      "tag": "DashboardNotifications",
+      "summary": "Get all dashboard notifications",
+      "description": "Return all DashboardNotifications.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/dashboard_notifications",
+      "tag": "DashboardNotifications",
+      "summary": "Create dashboard notification",
+      "description": "Create a DashboardNotification.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/dashboard_notifications/{dashboard_notification_token}",
+      "tag": "DashboardNotifications",
+      "summary": "Get dashboard notification by token",
+      "description": "Return a DashboardNotification.",
+      "params": [
+        {
+          "name": "dashboard_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/dashboard_notifications/{dashboard_notification_token}",
+      "tag": "DashboardNotifications",
+      "summary": "Update dashboard notification",
+      "description": "Update a DashboardNotification.",
+      "params": [
+        {
+          "name": "dashboard_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/dashboard_notifications/{dashboard_notification_token}",
+      "tag": "DashboardNotifications",
+      "summary": "Delete dashboard notification",
+      "description": "Delete a DashboardNotification.",
+      "params": [
+        {
+          "name": "dashboard_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/widgets/{widget_token}",
+      "tag": "Dashboards",
+      "summary": "Get dashboard widget",
+      "description": "Return a Dashboard Widget.",
+      "params": [
+        {
+          "name": "widget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/widgets/{widget_token}",
+      "tag": "Dashboards",
+      "summary": "Delete dashboard widget",
+      "description": "Delete a Dashboard Widget.",
+      "params": [
+        {
+          "name": "widget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/widgets/{widget_token}",
+      "tag": "Dashboards",
+      "summary": "Update dashboard widget",
+      "description": "Update a single Dashboard Widget.",
+      "params": [
+        {
+          "name": "widget_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/dashboards",
+      "tag": "Dashboards",
+      "summary": "Get all dashboards",
+      "description": "Return all Dashboards.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "folder_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/dashboards",
+      "tag": "Dashboards",
+      "summary": "Create dashboard",
+      "description": "Create a Dashboard.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/dashboards/{dashboard_token}",
+      "tag": "Dashboards",
+      "summary": "Get dashboard by token",
+      "description": "Return a specific Dashboard.",
+      "params": [
+        {
+          "name": "dashboard_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/dashboards/{dashboard_token}",
+      "tag": "Dashboards",
+      "summary": "Update dashboard",
+      "description": "Update a Dashboard.",
+      "params": [
+        {
+          "name": "dashboard_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/dashboards/{dashboard_token}",
+      "tag": "Dashboards",
+      "summary": "Delete dashboard",
+      "description": "Delete a Dashboard.",
+      "params": [
+        {
+          "name": "dashboard_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/data_exports/{data_export_token}",
+      "tag": "DataExports",
+      "summary": "Get status of data export",
+      "description": "Get the status of a data export.",
+      "params": [
+        {
+          "name": "data_export_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/enrichment_sources",
+      "tag": "EnrichmentSources",
+      "summary": "Get all enrichment sources",
+      "description": "Return all EnrichmentSources.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/enrichment_sources/{enrichment_source_token}",
+      "tag": "EnrichmentSources",
+      "summary": "Get enrichment source by token",
+      "description": "Return an EnrichmentSource.",
+      "params": [
+        {
+          "name": "enrichment_source_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/enrichment_sources/{enrichment_source_token}/cost_integrations",
+      "tag": "EnrichmentSources",
+      "summary": "Get associated cost integrations",
+      "description": "Return associated cost integrations, including those with errors and excluding disabled associations.",
+      "params": [
+        {
+          "name": "enrichment_source_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/enrichment_sources/{enrichment_source_token}/ingest_tokens",
+      "tag": "EnrichmentSources",
+      "summary": "List enrichment source ingest tokens",
+      "description": "List ingest token metadata for this enrichment source. Secret credentials are never returned.",
+      "params": [
+        {
+          "name": "enrichment_source_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/enrichment_sources/{enrichment_source_token}/statistics",
+      "tag": "EnrichmentStatistics",
+      "summary": "Get enrichment statistics",
+      "description": "Return enrichment statistics.",
+      "params": [
+        {
+          "name": "enrichment_source_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/exchange_rates",
+      "tag": "ExchangeRates",
+      "summary": "Get all exchange rates",
+      "description": "Return all Exchange Rates.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/exchange_rates/csv",
+      "tag": "ExchangeRates",
+      "summary": "Upload exchange rates via CSV",
+      "description": "Upload Exchange Rates via CSV.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/financial_commitment_reports",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Get all financial commitment reports",
+      "description": "Return all FinancialCommitmentReports.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/financial_commitment_reports",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Create financial commitment report",
+      "description": "Create a FinancialCommitmentReport.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/financial_commitment_reports/{financial_commitment_report_token}",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Get financial commitment report by token",
+      "description": "Return a FinancialCommitmentReport.",
+      "params": [
+        {
+          "name": "financial_commitment_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/financial_commitment_reports/{financial_commitment_report_token}",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Update financial commitment report",
+      "description": "Update a FinancialCommitmentReport.",
+      "params": [
+        {
+          "name": "financial_commitment_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/financial_commitment_reports/{financial_commitment_report_token}",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Delete financial commitment report",
+      "description": "Delete a FinancialCommitmentReport.",
+      "params": [
+        {
+          "name": "financial_commitment_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/financial_commitment_reports/{financial_commitment_report_token}/costs",
+      "tag": "FinancialCommitmentReports",
+      "summary": "Get costs for financial commitment report",
+      "description": "Return costs for a FinancialCommitmentReport.",
+      "params": [
+        {
+          "name": "financial_commitment_report_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_bin",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "groupings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "on_demand_costs_scope",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "order",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/financial_commitments",
+      "tag": "FinancialCommitments",
+      "summary": "List financial commitments",
+      "description": "Return financial commitments from workspaces the caller can access. AWS commitments are limited to accounts assigned to each workspace.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/folders",
+      "tag": "Folders",
+      "summary": "Get all folders",
+      "description": "Return all Folders.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "type",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/folders",
+      "tag": "Folders",
+      "summary": "Create folder",
+      "description": "Create a Folder.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/folders/{folder_token}",
+      "tag": "Folders",
+      "summary": "Get folder by token",
+      "description": "Return a specific Folder.",
+      "params": [
+        {
+          "name": "folder_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/folders/{folder_token}",
+      "tag": "Folders",
+      "summary": "Update folder",
+      "description": "Update a Folder.",
+      "params": [
+        {
+          "name": "folder_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/folders/{folder_token}",
+      "tag": "Folders",
+      "summary": "Delete folder",
+      "description": "Delete a Folder.",
+      "params": [
+        {
+          "name": "folder_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/ingest_tokens",
+      "tag": "IngestTokens",
+      "summary": "List ingest tokens",
+      "description": "List ingest token metadata for an existing telemetry feed. Secret credentials are never returned.",
+      "params": [
+        {
+          "name": "feed_token",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/ingest_tokens",
+      "tag": "IngestTokens",
+      "summary": "Create ingest token",
+      "description": "Create an ingest token for an existing telemetry feed. Save plaintext_token securely; it is returned only once.",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/ingest_tokens/{token_id}/revoke",
+      "tag": "IngestTokens",
+      "summary": "Revoke ingest token",
+      "description": "Revoke an ingest token while preserving its metadata. Repeated revocation has no additional effect.",
+      "params": [
+        {
+          "name": "token_id",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/integrations",
+      "tag": "Integrations",
+      "summary": "Get all integrations",
+      "description": "Return all Integrations.",
+      "params": [
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "account_identifier",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/integrations/{integration_token}",
+      "tag": "Integrations",
+      "summary": "Get integration by token",
+      "description": "Return an Integration.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/integrations/{integration_token}",
+      "tag": "Integrations",
+      "summary": "Update integration",
+      "description": "Update an Integration.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/integrations/{integration_token}",
+      "tag": "Integrations",
+      "summary": "Delete integration",
+      "description": "Delete an Integration.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/custom_provider",
+      "tag": "Integrations",
+      "summary": "Create custom provider integration",
+      "description": "Create a Custom Provider Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/{integration_token}/costs.csv",
+      "tag": "Integrations",
+      "summary": "Upload custom provider costs",
+      "description": "Create UserCostsUpload via CSV for a Custom Provider Integration.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/integrations/{integration_token}/costs/{user_costs_upload_token}",
+      "tag": "Integrations",
+      "summary": "Delete user costs upload",
+      "description": "Delete a UserCostsUpload.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "user_costs_upload_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/integrations/{integration_token}/costs",
+      "tag": "Integrations",
+      "summary": "Get all user costs uploads",
+      "description": "List UserCostUploads.",
+      "params": [
+        {
+          "name": "integration_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/gcp",
+      "tag": "Integrations",
+      "summary": "Create GCP integration",
+      "description": "Create a GCP Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/azure",
+      "tag": "Integrations",
+      "summary": "Create Azure integration",
+      "description": "Create an Azure Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/twilio",
+      "tag": "Integrations",
+      "summary": "Create Twilio integration",
+      "description": "Create a Twilio Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/open_ai",
+      "tag": "Integrations",
+      "summary": "Create OpenAI integration",
+      "description": "Create an OpenAI Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/anthropic",
+      "tag": "Integrations",
+      "summary": "Create Anthropic integration",
+      "description": "Create an Anthropic Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/openrouter",
+      "tag": "Integrations",
+      "summary": "Create OpenRouter integration",
+      "description": "Create an OpenRouter Integration",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/integrations/xai",
+      "tag": "Integrations",
+      "summary": "Create SpaceXAI integration",
+      "description": "Create a SpaceXAI Integration",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/data_import_locks",
+      "tag": "Integrations",
+      "summary": "Get all data import locks",
+      "description": "Return all DataImportLocks for the current account. The current calendar month cannot be locked. The previous calendar month can be locked on or after the 15th of the current month.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/data_import_locks",
+      "tag": "Integrations",
+      "summary": "Create data import lock",
+      "description": "Create or update a DataImportLock for a provider. The current calendar month cannot be locked. The previous calendar month can be locked on or after the 15th of the current month.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/data_import_locks/{data_import_lock_token}",
+      "tag": "Integrations",
+      "summary": "Get data import lock",
+      "description": "Return a DataImportLock. The current calendar month cannot be locked. The previous calendar month can be locked on or after the 15th of the current month.",
+      "params": [
+        {
+          "name": "data_import_lock_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/data_import_locks/{data_import_lock_token}",
+      "tag": "Integrations",
+      "summary": "Update data import lock",
+      "description": "Update a DataImportLock. The current calendar month cannot be locked. The previous calendar month can be locked on or after the 15th of the current month.",
+      "params": [
+        {
+          "name": "data_import_lock_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/data_import_locks/{data_import_lock_token}",
+      "tag": "Integrations",
+      "summary": "Delete data import lock",
+      "description": "Delete a DataImportLock.",
+      "params": [
+        {
+          "name": "data_import_lock_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/data_import_locks/{data_import_lock_token}/unlock",
+      "tag": "Integrations",
+      "summary": "Unlock data imports",
+      "description": "Unlock all or part of a data import lock, optionally reimporting the unlocked months from extract. With reimport enabled, the lock is changed asynchronously; acceptance does not mean the unlock or imports have finished.",
+      "params": [
+        {
+          "name": "data_import_lock_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/invoices",
+      "tag": "Invoices",
+      "summary": "Get all invoices",
+      "description": "Returns a list of invoices (MSP invoicing required).",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "managed_account_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/invoices",
+      "tag": "Invoices",
+      "summary": "Create invoice",
+      "description": "Create an invoice (MSP accounts only).",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/invoices/{invoice_token}",
+      "tag": "Invoices",
+      "summary": "Get invoice by token",
+      "description": "Return an invoice.",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/invoices/{invoice_token}/download",
+      "tag": "Invoices",
+      "summary": "Get invoice file",
+      "description": "Download invoice file (PDF or CSV).",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/invoices/{invoice_token}/send",
+      "tag": "Invoices",
+      "summary": "Send invoice",
+      "description": "Send invoice via email.",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/invoices/{invoice_token}/send_and_approve",
+      "tag": "Invoices",
+      "summary": "Send and approve invoice",
+      "description": "Send and approve invoice via email (MSP accounts only).",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/invoices/{invoice_token}/cost_report",
+      "tag": "Invoices",
+      "summary": "Get cost report URL",
+      "description": "Get cost report URL for invoice period.",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/invoices/{invoice_token}/regenerate",
+      "tag": "Invoices",
+      "summary": "Regenerate invoice",
+      "description": "Regenerate an existing invoice (MSP accounts only).",
+      "params": [
+        {
+          "name": "invoice_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/kubernetes_efficiency_reports",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Get all Kubernetes efficiency reports",
+      "description": "Return all KubernetesEfficiencyReports.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/kubernetes_efficiency_reports",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Create Kubernetes efficiency report",
+      "description": "Create a KubernetesEfficiencyReport.",
+      "params": []
+    },
+    {
+      "method": "POST",
+      "path": "/kubernetes_efficiency_reports/data_exports",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Generate Kubernetes efficiency data export",
+      "description": "Generate a DataExport of Kubernetes efficiency data.",
+      "params": [
+        {
+          "name": "groupings",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/kubernetes_efficiency_reports/{kubernetes_efficiency_report_token}",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Get Kubernetes efficiency report by token",
+      "description": "Return a KubernetesEfficiencyReport.",
+      "params": [
+        {
+          "name": "kubernetes_efficiency_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/kubernetes_efficiency_reports/{kubernetes_efficiency_report_token}",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Update Kubernetes efficiency report",
+      "description": "Update a KubernetesEfficiencyReport.",
+      "params": [
+        {
+          "name": "kubernetes_efficiency_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/kubernetes_efficiency_reports/{kubernetes_efficiency_report_token}",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Delete Kubernetes efficiency report",
+      "description": "Delete a KubernetesEfficiencyReport.",
+      "params": [
+        {
+          "name": "kubernetes_efficiency_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/kubernetes_efficiency_reports/{kubernetes_efficiency_report_token}/costs",
+      "tag": "KubernetesEfficiencyReports",
+      "summary": "Get costs for Kubernetes efficiency report",
+      "description": "Return costs for a KubernetesEfficiencyReport.",
+      "params": [
+        {
+          "name": "kubernetes_efficiency_report_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_bin",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "groupings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "order",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/managed_accounts",
+      "tag": "ManagedAccounts",
+      "summary": "Get all managed accounts",
+      "description": "Returns a list of managed accounts.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/managed_accounts",
+      "tag": "ManagedAccounts",
+      "summary": "Create managed account",
+      "description": "Create a Managed Account.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/managed_accounts/{managed_account_token}",
+      "tag": "ManagedAccounts",
+      "summary": "Get managed account by token",
+      "description": "Return a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/managed_accounts/{managed_account_token}",
+      "tag": "ManagedAccounts",
+      "summary": "Update managed account",
+      "description": "Update a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/managed_accounts/{managed_account_token}",
+      "tag": "ManagedAccounts",
+      "summary": "Delete managed account",
+      "description": "Delete a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/managed_accounts/{managed_account_token}/sso_connection",
+      "tag": "ManagedAccounts",
+      "summary": "Update SSO configuration for managed account",
+      "description": "Update SSO configuration for a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/managed_accounts/{managed_account_token}/sso_connection",
+      "tag": "ManagedAccounts",
+      "summary": "Configure SSO for managed account",
+      "description": "Configure SSO for a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/managed_accounts/{managed_account_token}/sso_connection",
+      "tag": "ManagedAccounts",
+      "summary": "Delete SSO connection for managed account",
+      "description": "Delete SSO connection for a Managed Account.",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/managed_accounts/{managed_account_token}/integrations/{access_credential_token}",
+      "tag": "ManagedAccounts",
+      "summary": "Get managed account integration",
+      "description": "Returns the Integration delegated to this Managed Account from the Access Credential named in the path, along with the provider account identifiers it imports. Delegate an Access Credential to a Managed Account with acce",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "access_credential_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/managed_accounts/{managed_account_token}/integrations/{access_credential_token}",
+      "tag": "ManagedAccounts",
+      "summary": "Update managed account integration",
+      "description": "Replaces the provider account identifiers a delegated Integration imports. An empty array applies no filter, so every provider account the Access Credential can see is imported. Identifiers are only accepted for provider",
+      "params": [
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "access_credential_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/me",
+      "tag": "Me",
+      "summary": "Get authenticated user info",
+      "description": "Get information about the authenticated BearerToken.",
+      "params": []
+    },
+    {
+      "method": "PUT",
+      "path": "/me",
+      "tag": "Me",
+      "summary": "Update authenticated user",
+      "description": "Update the authenticated User.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/network_flow_logs",
+      "tag": "NetworkFlowLogs",
+      "summary": "Get network flow logs",
+      "description": "Return aggregated Network Flow Logs for a saved report or ad hoc VQL query.",
+      "params": [
+        {
+          "name": "network_flow_report_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_interval",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "groupings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "flow_direction",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "flow_weight",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/network_flow_reports",
+      "tag": "NetworkFlowReports",
+      "summary": "Get all network flow reports",
+      "description": "Return all NetworkFlowReports.",
+      "params": [
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/network_flow_reports",
+      "tag": "NetworkFlowReports",
+      "summary": "Create network flow report",
+      "description": "Create a NetworkFlowReport.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/network_flow_reports/{network_flow_report_token}",
+      "tag": "NetworkFlowReports",
+      "summary": "Get network flow report by token",
+      "description": "Return a NetworkFlowReport.",
+      "params": [
+        {
+          "name": "network_flow_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/network_flow_reports/{network_flow_report_token}",
+      "tag": "NetworkFlowReports",
+      "summary": "Update network flow report",
+      "description": "Update a NetworkFlowReport.",
+      "params": [
+        {
+          "name": "network_flow_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/network_flow_reports/{network_flow_report_token}",
+      "tag": "NetworkFlowReports",
+      "summary": "Delete network flow report",
+      "description": "Delete a NetworkFlowReport.",
+      "params": [
+        {
+          "name": "network_flow_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/ping",
+      "tag": "Ping",
+      "summary": "",
+      "description": "This is a health check endpoint that can be used to determine Northstar API healthiness. It will return 200 if everything is running smoothly.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/products/{product_id}/prices",
+      "tag": "Prices",
+      "summary": "Get prices for a product",
+      "description": "Return available Prices across all Regions for a Product.",
+      "params": [
+        {
+          "name": "product_id",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/products/{product_id}/prices/{id}",
+      "tag": "Prices",
+      "summary": "Get price by ID",
+      "description": "Returns a price",
+      "params": [
+        {
+          "name": "product_id",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "id",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/products",
+      "tag": "Prices",
+      "summary": "Get all products",
+      "description": "Return available Products for a Service. For example, with a Provider of AWS and a Service of EC2, Products will be a list of all EC2 Instances. By default, this endpoint returns all Products across all Services and Prov",
+      "params": [
+        {
+          "name": "provider_id",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "service_id",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "name",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/products/{id}",
+      "tag": "Prices",
+      "summary": "Get product by ID",
+      "description": "Return a product",
+      "params": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendations",
+      "tag": "Recommendations",
+      "summary": "Get all recommendations",
+      "description": "Return all Recommendations. Use the `type` query parameter with a fuzzy fragment to filter recommendation type case-insensitively (for example: aws, aws:ec2, aws:ec2:rightsizing).",
+      "params": [
+        {
+          "name": "tags",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "tag_key",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "tag_value",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "billing_account_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "account_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "regions",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "status",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "min_savings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider_account_id",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "category",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "type",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendations/{recommendation_token}",
+      "tag": "Recommendations",
+      "summary": "Get recommendation by token",
+      "description": "Return a Recommendation.",
+      "params": [
+        {
+          "name": "recommendation_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendations/{recommendation_token}/resources",
+      "tag": "Recommendations",
+      "summary": "Get all resources for a recommendation",
+      "description": "Return all Active Resources, including Recommendation Actions, referenced in this Recommendation.",
+      "params": [
+        {
+          "name": "recommendation_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendations/{recommendation_token}/resources/{resource_token}",
+      "tag": "Recommendations",
+      "summary": "Get specific resource for a recommendation",
+      "description": "Return an Active Resource, including Recommendation Actions, referenced in this Recommendation.",
+      "params": [
+        {
+          "name": "recommendation_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "resource_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendations/by_type/{type}/resources",
+      "tag": "Recommendations",
+      "summary": "Get all resources for a recommendation type",
+      "description": "Return all Active Resources associated with recommendations of the specified type.",
+      "params": [
+        {
+          "name": "type",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "tags",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "tag_key",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "tag_value",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "provider_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "billing_account_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "account_ids",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "regions",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "status",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "min_savings",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/recommendation_views",
+      "tag": "RecommendationViews",
+      "summary": "Get all recommendation views",
+      "description": "Return all RecommendationViews.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/recommendation_views",
+      "tag": "RecommendationViews",
+      "summary": "Create recommendation view",
+      "description": "Create a RecommendationView.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/recommendation_views/{recommendation_view_token}",
+      "tag": "RecommendationViews",
+      "summary": "Get recommendation view by token",
+      "description": "Return a specific RecommendationView.",
+      "params": [
+        {
+          "name": "recommendation_view_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/recommendation_views/{recommendation_view_token}",
+      "tag": "RecommendationViews",
+      "summary": "Update recommendation view",
+      "description": "Update a RecommendationView.",
+      "params": [
+        {
+          "name": "recommendation_view_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/recommendation_views/{recommendation_view_token}",
+      "tag": "RecommendationViews",
+      "summary": "Delete recommendation view",
+      "description": "Delete a RecommendationView.",
+      "params": [
+        {
+          "name": "recommendation_view_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/report_forecasts",
+      "tag": "ReportForecasts",
+      "summary": "Get all report forecasts",
+      "description": "Return all scenario-model ReportForecasts for a CostReport.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/report_forecasts",
+      "tag": "ReportForecasts",
+      "summary": "Create report forecast",
+      "description": "Create a scenario-model ReportForecast.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/report_forecasts/{report_forecast_token}",
+      "tag": "ReportForecasts",
+      "summary": "Get report forecast by token",
+      "description": "Return a scenario-model ReportForecast.",
+      "params": [
+        {
+          "name": "report_forecast_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/report_forecasts/{report_forecast_token}",
+      "tag": "ReportForecasts",
+      "summary": "Update report forecast",
+      "description": "Update a scenario-model ReportForecast.",
+      "params": [
+        {
+          "name": "report_forecast_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/report_forecasts/{report_forecast_token}",
+      "tag": "ReportForecasts",
+      "summary": "Delete report forecast",
+      "description": "Delete a scenario-model ReportForecast.",
+      "params": [
+        {
+          "name": "report_forecast_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/report_notifications",
+      "tag": "ReportNotifications",
+      "summary": "Get all report notifications",
+      "description": "Return all ReportNotifications.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/report_notifications",
+      "tag": "ReportNotifications",
+      "summary": "Create report notification",
+      "description": "Create a ReportNotification.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/report_notifications/{report_notification_token}",
+      "tag": "ReportNotifications",
+      "summary": "Get report notification by token",
+      "description": "Return a ReportNotification.",
+      "params": [
+        {
+          "name": "report_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/report_notifications/{report_notification_token}",
+      "tag": "ReportNotifications",
+      "summary": "Update report notification",
+      "description": "Update a ReportNotification.",
+      "params": [
+        {
+          "name": "report_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/report_notifications/{report_notification_token}",
+      "tag": "ReportNotifications",
+      "summary": "Delete report notification",
+      "description": "Delete a ReportNotification.",
+      "params": [
+        {
+          "name": "report_notification_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/resource_reports/columns",
+      "tag": "ResourceReports",
+      "summary": "Get resource report columns",
+      "description": "List available columns for a resource type.",
+      "params": [
+        {
+          "name": "resource_type",
+          "in": "query",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/resource_reports",
+      "tag": "ResourceReports",
+      "summary": "Get all resource reports",
+      "description": "Return all ResourceReports.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/resource_reports",
+      "tag": "ResourceReports",
+      "summary": "Create resource report",
+      "description": "Create a ResourceReport.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/resource_reports/{resource_report_token}",
+      "tag": "ResourceReports",
+      "summary": "Get resource report by token",
+      "description": "Return a ResourceReport.",
+      "params": [
+        {
+          "name": "resource_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/resource_reports/{resource_report_token}",
+      "tag": "ResourceReports",
+      "summary": "Update resource report",
+      "description": "Update a ResourceReport.",
+      "params": [
+        {
+          "name": "resource_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/resource_reports/{resource_report_token}",
+      "tag": "ResourceReports",
+      "summary": "Delete resource report",
+      "description": "Delete a ResourceReport.",
+      "params": [
+        {
+          "name": "resource_report_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/resources",
+      "tag": "Resources",
+      "summary": "Get resources",
+      "description": "Return Resources contained in a ResourceReport",
+      "params": [
+        {
+          "name": "resource_report_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "include_cost",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/resources/{resource_token}",
+      "tag": "Resources",
+      "summary": "Get resource by token",
+      "description": "Return a single Resource",
+      "params": [
+        {
+          "name": "resource_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "include_cost",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/saved_filters",
+      "tag": "SavedFilters",
+      "summary": "Get all saved filters",
+      "description": "Return all SavedFilters that can be applied to a CostReport.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/saved_filters",
+      "tag": "SavedFilters",
+      "summary": "Create saved filter",
+      "description": "Create a SavedFilter for CostReports.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/saved_filters/{saved_filter_token}",
+      "tag": "SavedFilters",
+      "summary": "Get saved filter by token",
+      "description": "Return a specific SavedFilter.",
+      "params": [
+        {
+          "name": "saved_filter_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/saved_filters/{saved_filter_token}",
+      "tag": "SavedFilters",
+      "summary": "Update saved filter",
+      "description": "Update a SavedFilter for CostReports.",
+      "params": [
+        {
+          "name": "saved_filter_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/saved_filters/{saved_filter_token}",
+      "tag": "SavedFilters",
+      "summary": "Delete saved filter",
+      "description": "Delete a SavedFilter for CostReports.",
+      "params": [
+        {
+          "name": "saved_filter_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/scenario_models",
+      "tag": "ScenarioModels",
+      "summary": "Get all scenario models",
+      "description": "Return all ScenarioModels.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/scenario_models",
+      "tag": "ScenarioModels",
+      "summary": "Create scenario model",
+      "description": "Create a ScenarioModel.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/scenario_models/{scenario_model_token}",
+      "tag": "ScenarioModels",
+      "summary": "Get scenario model by token",
+      "description": "Return a ScenarioModel.",
+      "params": [
+        {
+          "name": "scenario_model_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/scenario_models/{scenario_model_token}",
+      "tag": "ScenarioModels",
+      "summary": "Update scenario model",
+      "description": "Update a ScenarioModel.",
+      "params": [
+        {
+          "name": "scenario_model_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/scenario_models/{scenario_model_token}",
+      "tag": "ScenarioModels",
+      "summary": "Delete scenario model",
+      "description": "Delete a ScenarioModel.",
+      "params": [
+        {
+          "name": "scenario_model_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/segments",
+      "tag": "Segments",
+      "summary": "Get all segments",
+      "description": "Return all Segments.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/segments",
+      "tag": "Segments",
+      "summary": "Create segment",
+      "description": "Create a Segment.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/segments/{segment_token}",
+      "tag": "Segments",
+      "summary": "Get segment by token",
+      "description": "Return a Segment.",
+      "params": [
+        {
+          "name": "segment_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/segments/{segment_token}",
+      "tag": "Segments",
+      "summary": "Update segment",
+      "description": "Update a Segment.",
+      "params": [
+        {
+          "name": "segment_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/segments/{segment_token}",
+      "tag": "Segments",
+      "summary": "Delete segment",
+      "description": "Delete a Segment.",
+      "params": [
+        {
+          "name": "segment_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tags",
+      "tag": "Tags",
+      "summary": "Get all tags",
+      "description": "Return all Tags that the current API token has access to.",
+      "params": [
+        {
+          "name": "providers",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "search_query",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "sort_direction",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/tags",
+      "tag": "Tags",
+      "summary": "Update tag",
+      "description": "Updates an existing Tag.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/tags/{key}/values",
+      "tag": "Tags",
+      "summary": "Get tag values",
+      "description": "Returns corresponding TagValues for a given Tag.",
+      "params": [
+        {
+          "name": "key",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "providers",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "sort_direction",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "search_query",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/teams",
+      "tag": "Teams",
+      "summary": "Get all teams",
+      "description": "Return all Teams that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "workspace_token",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/teams",
+      "tag": "Teams",
+      "summary": "Create team",
+      "description": "Create a new Team.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/teams/{team_token}",
+      "tag": "Teams",
+      "summary": "Get team by token",
+      "description": "Return a specific Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/teams/{team_token}",
+      "tag": "Teams",
+      "summary": "Update team",
+      "description": "Update a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/teams/{team_token}",
+      "tag": "Teams",
+      "summary": "Delete team",
+      "description": "Delete a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/teams/{team_token}/workspaces",
+      "tag": "Teams",
+      "summary": "Get team workspaces",
+      "description": "Return the accessible Workspaces associated with a Team, including each Workspace's name, creation time, and the Team's role.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/teams/{team_token}/workspaces",
+      "tag": "Teams",
+      "summary": "Add team workspace",
+      "description": "Associate a Workspace with a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/teams/{team_token}/workspaces/{workspace_token}",
+      "tag": "Teams",
+      "summary": "Update team workspace",
+      "description": "Change the Team's role in an associated Workspace.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "workspace_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/teams/{team_token}/workspaces/{workspace_token}",
+      "tag": "Teams",
+      "summary": "Remove team workspace",
+      "description": "Remove a Workspace association from a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "workspace_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/teams/{team_token}/managed_accounts",
+      "tag": "Teams",
+      "summary": "Get team managed accounts",
+      "description": "Return the Managed Accounts a Team has been explicitly allowed or denied access to, including each Managed Account's name and creation time.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/teams/{team_token}/managed_accounts",
+      "tag": "Teams",
+      "summary": "Add team managed account",
+      "description": "Allow or deny a Team access to a Managed Account.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/teams/{team_token}/managed_accounts/{managed_account_token}",
+      "tag": "Teams",
+      "summary": "Update team managed account",
+      "description": "Change whether a Team is allowed or denied access to a Managed Account.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/teams/{team_token}/managed_accounts/{managed_account_token}",
+      "tag": "Teams",
+      "summary": "Remove team managed account",
+      "description": "Remove a Team's explicit access setting for a Managed Account, returning it to the default.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "managed_account_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/teams/{team_token}/members",
+      "tag": "Teams",
+      "summary": "Get team members",
+      "description": "Return all members of a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/teams/{team_token}/members",
+      "tag": "Teams",
+      "summary": "Add team member",
+      "description": "Add a member to a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/teams/{team_token}/members/{user_token}",
+      "tag": "Teams",
+      "summary": "Remove team member",
+      "description": "Remove a member from a Team.",
+      "params": [
+        {
+          "name": "team_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "user_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/unit_costs/data_exports",
+      "tag": "UnitCosts",
+      "summary": "Generate data export of unit costs",
+      "description": "Generate a DataExport of unit costs.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/unit_costs",
+      "tag": "UnitCosts",
+      "summary": "Get all unit costs for a cost report",
+      "description": "Return all UnitCosts for a CostReport.",
+      "params": [
+        {
+          "name": "cost_report_token",
+          "in": "query",
+          "required": true
+        },
+        {
+          "name": "start_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "date_bin",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "order",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/user_feedback",
+      "tag": "UserFeedback",
+      "summary": "Submit user feedback",
+      "description": "Provide UserFeedback for our product and features.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "tag": "Users",
+      "summary": "Get all users",
+      "description": "Return all Users that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/users/{user_token}",
+      "tag": "Users",
+      "summary": "Get user by token",
+      "description": "Return a specific User.",
+      "params": [
+        {
+          "name": "user_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/users/{user_token}",
+      "tag": "Users",
+      "summary": "Update a user",
+      "description": "Update a specific User.",
+      "params": [
+        {
+          "name": "user_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/virtual_tag_configs",
+      "tag": "VirtualTags",
+      "summary": "Get all virtual tag configs",
+      "description": "Return all VirtualTagConfigs that the current API token has access to.",
+      "params": [
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/virtual_tag_configs",
+      "tag": "VirtualTags",
+      "summary": "Create virtual tag config",
+      "description": "Create a new VirtualTagConfig.",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/virtual_tag_configs/{token}",
+      "tag": "VirtualTags",
+      "summary": "Get virtual tag config by token",
+      "description": "Return a specific VirtualTagConfig.",
+      "params": [
+        {
+          "name": "token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/virtual_tag_configs/{token}",
+      "tag": "VirtualTags",
+      "summary": "Update virtual tag config",
+      "description": "Updates an existing VirtualTagConfig.",
+      "params": [
+        {
+          "name": "token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/virtual_tag_configs/{token}",
+      "tag": "VirtualTags",
+      "summary": "Delete virtual tag config",
+      "description": "Deletes an existing VirtualTagConfig.",
+      "params": [
+        {
+          "name": "token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/virtual_tag_configs/{token}/status",
+      "tag": "VirtualTags",
+      "summary": "Get virtual tag config processing status",
+      "description": "Return the processing status of a specific VirtualTagConfig.",
+      "params": [
+        {
+          "name": "token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/virtual_tag_configs/{token}/async",
+      "tag": "VirtualTags",
+      "summary": "Update virtual tag config asynchronously",
+      "description": "Asynchronously updates an existing VirtualTagConfig.",
+      "params": [
+        {
+          "name": "token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/virtual_tag_configs/async/{request_id}",
+      "tag": "VirtualTags",
+      "summary": "Get async virtual tag config update status",
+      "description": "Check the status of an async VirtualTagConfig update.",
+      "params": [
+        {
+          "name": "request_id",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/virtual_tag_configs/{virtual_tag_config_token}/values",
+      "tag": "VirtualTags",
+      "summary": "Create virtual tag config value",
+      "description": "Create a VirtualTagConfigValue.",
+      "params": [
+        {
+          "name": "virtual_tag_config_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/virtual_tag_configs/{virtual_tag_config_token}/values/{virtual_tag_config_value_token}",
+      "tag": "VirtualTags",
+      "summary": "Get virtual tag config value by token",
+      "description": "Return a VirtualTagConfigValue.",
+      "params": [
+        {
+          "name": "virtual_tag_config_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "virtual_tag_config_value_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/virtual_tag_configs/{virtual_tag_config_token}/values/{virtual_tag_config_value_token}",
+      "tag": "VirtualTags",
+      "summary": "Delete virtual tag config value",
+      "description": "Delete a VirtualTagConfigValue.",
+      "params": [
+        {
+          "name": "virtual_tag_config_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "virtual_tag_config_value_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PATCH",
+      "path": "/virtual_tag_configs/{virtual_tag_config_token}/values/{virtual_tag_config_value_token}",
+      "tag": "VirtualTags",
+      "summary": "Update virtual tag config value",
+      "description": "Update a VirtualTagConfigValue.",
+      "params": [
+        {
+          "name": "virtual_tag_config_token",
+          "in": "path",
+          "required": true
+        },
+        {
+          "name": "virtual_tag_config_value_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces",
+      "tag": "Workspaces",
+      "summary": "Get all workspaces",
+      "description": "Return all Workspaces that the current API token has access to.",
+      "params": [
+        {
+          "name": "page",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "in": "query",
+          "required": false
+        },
+        {
+          "name": "q",
+          "in": "query",
+          "required": false
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/workspaces",
+      "tag": "Workspaces",
+      "summary": "Create workspace",
+      "description": "Create a workspace",
+      "params": []
+    },
+    {
+      "method": "GET",
+      "path": "/workspaces/{workspace_token}",
+      "tag": "Workspaces",
+      "summary": "Get workspace by token",
+      "description": "Return a specific Workspace.",
+      "params": [
+        {
+          "name": "workspace_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/workspaces/{workspace_token}",
+      "tag": "Workspaces",
+      "summary": "Update workspace",
+      "description": "Update a workspace",
+      "params": [
+        {
+          "name": "workspace_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/workspaces/{workspace_token}",
+      "tag": "Workspaces",
+      "summary": "Delete workspace",
+      "description": "Delete a workspace",
+      "params": [
+        {
+          "name": "workspace_token",
+          "in": "path",
+          "required": true
+        }
+      ]
+    }
+  ]
+}
